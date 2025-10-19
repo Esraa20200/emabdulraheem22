@@ -1,50 +1,58 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>Contact - ESRA'A MORSHED ARSAN ABDULRAHEEM</title>
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <title>Contact - ESRA'A MORSHED ARSAN ABDULRAHEEM</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<h1>Contact Me</h1>
-<p>Fill this form to reach me</p>
-<form id="cform">
-  <label>Name:</label><br>
-  <input id="name"><br><br>
+  <h1>Contact Me</h1>
+  <p>Fill this form to reach me</p>
 
-  <label>Email:</label><br>
-  <input id="email" type="email"><br><br>
+  <form id="cform">
+    <label>Name:</label><br>
+    <input id="name"><br><br>
 
-  <label>Country:</label><br>
-  <input id="country"><br><br>
+    <label>Email:</label><br>
+    <input id="email" type="email"><br><br>
 
-  <label>Message:</label><br>
-  <textarea id="msg" rows="3" cols="35"></textarea><br><br>
+    <label>Country:</label><br>
+    <input id="country"><br><br>
 
-  <button type="button" onclick="checkForm()">Submit</button>
-</form>
+    <label>Message:</label><br>
+    <textarea id="msg" rows="3" cols="35"></textarea><br><br>
 
-<p id="status" style="margin-top:12px;"></p>
+    <button type="button" onclick="checkForm()">Submit</button>
+  </form>
 
-<p><a href="index.html">Back to Home</a></p>
+  <p id="status" style="margin-top:12px;"></p>
 
-<script>
-function checkForm(){
-  var n = document.getElementById('name').value.trim();
-  var m = document.getElementById('email').value.trim();
-  var c = document.getElementById('country').value.trim();
-  var t = document.getElementById('msg').value.trim();
-  var s = document.getElementById('status');
+  <p><a href="index.html">Back to Home</a></p>
 
-  if(n==='' || m==='' || c==='' || t===''){
-    s.textContent = 'Please fill all fields';
-    s.style.color = '#b00020';
-  } else {
-    s.textContent = 'Form sent!';
-    s.style.color = '#0a7f2e';
- }
-}
+  <script>
+    function checkForm() {
+      var n = document.getElementById('name').value.trim();
+      var m = document.getElementById('email').value.trim();
+      var c = document.getElementById('country').value.trim();
+      var t = document.getElementById('msg').value.trim();
+      var s = document.getElementById('status');
+
+      if (n === '' || m === '' || c === '' || t === '') {
+        s.textContent = 'Please fill all fields';
+        s.style.color = '#b00020';
+      } else {
+        s.textContent = 'Form sent!';
+        s.style.color = '#0a7f2e';
+        alert('Form submitted successfully!');
+      }
+    }
+  </script>
+</body>
+</html>
+
+
 </script>
 </body>
            </html>
+
 
